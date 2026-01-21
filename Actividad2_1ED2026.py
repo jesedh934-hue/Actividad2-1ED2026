@@ -1,0 +1,1 @@
+print("Hello Wordl!, LIDTS 2-O Estructura de datos 2026.")  
